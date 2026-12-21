@@ -1,0 +1,28 @@
+system,fee_type,band,prices,hospitals
+Adventist HealthCare,hospital,a. 100% of list,86231,3
+Adventist HealthCare,hospital,e. not comparable,96,3
+Atlantic General,hospital,a. 100% of list,11376,1
+Atlantic General,hospital,e. not comparable,2,1
+GBMC,hospital,a. 100% of list,48870,1
+GBMC,hospital,e. not comparable,103,1
+GBMC,professional,a. 100% of list,1652,1
+GBMC,professional,b. 98 to 99.9%,212,1
+GBMC,professional,c. 88 to 97.9%,1584,1
+GBMC,professional,d. outside 88 to 100%,82390,1
+GBMC,professional,e. not comparable,804,1
+Holy Cross Health,hospital,a. 100% of list,6,1
+Holy Cross Health,hospital,b. 98 to 99.9%,22809836,2
+Holy Cross Health,hospital,c. 88 to 97.9%,4643883,2
+Holy Cross Health,hospital,d. outside 88 to 100%,26874,1
+Holy Cross Health,hospital,e. not comparable,3136,1
+Holy Cross Health,professional,a. 100% of list,9278268,2
+Holy Cross Health,professional,b. 98 to 99.9%,36,2
+Holy Cross Health,professional,c. 88 to 97.9%,202,2
+Holy Cross Health,professional,d. outside 88 to 100%,111548,2
+Holy Cross Health,professional,e. not comparable,276,2
+Johns Hopkins Medicine,hospital,a. 100% of list,39839,4
+Johns Hopkins Medicine,hospital,c. 88 to 97.9%,51298,4
+MedStar Health,hospital,a. 100% of list,43061139,7
+MedStar Health,hospital,e. not comparable,74415,7
+TidalHealth,hospital,a. 100% of list,30104,1
+TidalHealth,hospital,e. not comparable,14050,1
