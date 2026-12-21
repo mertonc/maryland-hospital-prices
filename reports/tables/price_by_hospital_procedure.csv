@@ -1,0 +1,670 @@
+code,procedure,hospital_name,system,list_price,lowest_listed,distinct_prices
+36415,Blood draw,Greater Baltimore Medical Center,GBMC,6.0,6.0,1
+36415,Blood draw,Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,13.36,13.36,1
+36415,Blood draw,Holy Cross Germantown Hospital,Holy Cross Health,16.71,16.71,1
+36415,Blood draw,Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,16.75,3.0,2
+36415,Blood draw,MedStar St. Mary's Hospital,MedStar Health,17.45,17.45,1
+36415,Blood draw,MedStar Franklin Square Medical Center,MedStar Health,17.48,17.48,1
+36415,Blood draw,Luminis Health Doctors Community Medical Center,Luminis Health,17.81,17.81,1
+36415,Blood draw,UM St. Joseph Medical Center,Univ. of Maryland Medical System,19.44,19.44,1
+36415,Blood draw,"Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,19.62,19.62,1
+36415,Blood draw,"Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,19.78,19.78,1
+36415,Blood draw,UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,20.0,20.0,1
+36415,Blood draw,UM Charles Regional Medical Center,Univ. of Maryland Medical System,20.0,20.0,1
+36415,Blood draw,UM Capital Region Medical Center,Univ. of Maryland Medical System,20.4,20.4,1
+36415,Blood draw,Suburban Hospital,Johns Hopkins Medicine,20.48,20.48,1
+36415,Blood draw,The Johns Hopkins Hospital,Johns Hopkins Medicine,21.44,3.0,3
+36415,Blood draw,MedStar Montgomery Medical Center,MedStar Health,21.59,21.59,1
+36415,Blood draw,"Frederick Health Hospital, Inc.",Frederick Health,23.16,6.0,5
+36415,Blood draw,MedStar Southern Hospital Center,MedStar Health,23.46,23.46,1
+36415,Blood draw,Holy Cross Hospital-Silver Spring,Holy Cross Health,23.49,23.49,1
+36415,Blood draw,MedStar Harbor Hospital,MedStar Health,23.8,23.8,1
+36415,Blood draw,MedStar Good Samaritan Hospital,MedStar Health,23.97,23.97,1
+36415,Blood draw,Atlantic General Hospital,Atlantic General,25.04,25.04,1
+36415,Blood draw,University of Maryland Medical Center,Univ. of Maryland Medical System,25.44,25.44,1
+36415,Blood draw,"Mercy Medical Center, Inc.",Mercy,26.18,26.18,1
+36415,Blood draw,MedStar Union Memorial Hospital,MedStar Health,26.54,26.54,1
+36415,Blood draw,Meritus Medical Center,Meritus,26.64,26.64,1
+36415,Blood draw,UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,26.72,26.72,1
+36415,Blood draw,Luminis Health Anne Arundel Medical Center,Luminis Health,29.12,14.56,2
+36415,Blood draw,"Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,29.13,29.13,1
+36415,Blood draw,UM Shore Medical Center at Easton,Univ. of Maryland Medical System,30.8,30.8,1
+36415,Blood draw,UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,66.08,66.08,1
+70450,"CT head, no contrast",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,53.34,53.34,1
+70450,"CT head, no contrast",MedStar St. Mary's Hospital,MedStar Health,61.22,61.22,1
+70450,"CT head, no contrast",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,62.37,62.37,1
+70450,"CT head, no contrast",Meritus Medical Center,Meritus,63.21,63.21,1
+70450,"CT head, no contrast",Suburban Hospital,Johns Hopkins Medicine,66.03,66.03,1
+70450,"CT head, no contrast",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,67.62,67.62,1
+70450,"CT head, no contrast",MedStar Montgomery Medical Center,MedStar Health,71.25,71.25,1
+70450,"CT head, no contrast",UM Capital Region Medical Center,Univ. of Maryland Medical System,71.61,71.61,1
+70450,"CT head, no contrast",MedStar Franklin Square Medical Center,MedStar Health,73.5,73.5,1
+70450,"CT head, no contrast",UM Charles Regional Medical Center,Univ. of Maryland Medical System,73.5,73.5,1
+70450,"CT head, no contrast",Luminis Health Anne Arundel Medical Center,Luminis Health,81.69,81.69,1
+70450,"CT head, no contrast",UM St. Joseph Medical Center,Univ. of Maryland Medical System,86.73,86.73,1
+70450,"CT head, no contrast",Luminis Health Doctors Community Medical Center,Luminis Health,87.21,87.21,1
+70450,"CT head, no contrast",MedStar Southern Hospital Center,MedStar Health,88.37,88.37,1
+70450,"CT head, no contrast","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,90.86,90.86,1
+70450,"CT head, no contrast",Greater Baltimore Medical Center,GBMC,97.84,97.84,1
+70450,"CT head, no contrast","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,100.35,100.35,1
+70450,"CT head, no contrast",University of Maryland Medical Center,Univ. of Maryland Medical System,105.63,105.63,1
+70450,"CT head, no contrast","Frederick Health Hospital, Inc.",Frederick Health,107.41,107.41,1
+70450,"CT head, no contrast",TidalHealth Peninsula,TidalHealth,107.92,107.92,1
+70450,"CT head, no contrast",MedStar Good Samaritan Hospital,MedStar Health,111.4,111.4,1
+70450,"CT head, no contrast",MedStar Harbor Hospital,MedStar Health,120.65,120.65,1
+70450,"CT head, no contrast",Atlantic General Hospital,Atlantic General,126.84,126.84,1
+70450,"CT head, no contrast",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,129.6,129.6,1
+70450,"CT head, no contrast",Holy Cross Hospital-Silver Spring,Holy Cross Health,133.6,133.6,1
+70450,"CT head, no contrast","Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,134.54,134.54,1
+70450,"CT head, no contrast",MedStar Union Memorial Hospital,MedStar Health,139.26,139.26,1
+70450,"CT head, no contrast",Holy Cross Germantown Hospital,Holy Cross Health,143.45,143.45,1
+70450,"CT head, no contrast","Mercy Medical Center, Inc.",Mercy,146.59,146.59,1
+70450,"CT head, no contrast",The Johns Hopkins Hospital,Johns Hopkins Medicine,148.72,148.72,1
+70450,"CT head, no contrast",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,170.26,112.71,3
+70450,"CT head, no contrast",UMMC Midtown Campus,Univ. of Maryland Medical System,227.85,227.85,1
+70450,"CT head, no contrast",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,259.14,259.14,1
+70450,"CT head, no contrast",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,277.83,277.83,1
+70551,"MRI brain, no contrast",Suburban Hospital,Johns Hopkins Medicine,251.62,251.62,1
+70551,"MRI brain, no contrast",MedStar St. Mary's Hospital,MedStar Health,252.37,252.37,1
+70551,"MRI brain, no contrast",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,254.58,252.87,2
+70551,"MRI brain, no contrast","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,265.26,265.26,1
+70551,"MRI brain, no contrast",Luminis Health Anne Arundel Medical Center,Luminis Health,268.84,268.84,1
+70551,"MRI brain, no contrast",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,269.28,269.28,1
+70551,"MRI brain, no contrast",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,341.88,341.88,1
+70551,"MRI brain, no contrast",UM Charles Regional Medical Center,Univ. of Maryland Medical System,425.48,425.48,1
+70551,"MRI brain, no contrast",MedStar Franklin Square Medical Center,MedStar Health,426.44,426.44,1
+70551,"MRI brain, no contrast","Frederick Health Hospital, Inc.",Frederick Health,428.43,428.43,1
+70551,"MRI brain, no contrast","Mercy Medical Center, Inc.",Mercy,431.75,431.75,1
+70551,"MRI brain, no contrast",Holy Cross Germantown Hospital,Holy Cross Health,437.24,437.24,1
+70551,"MRI brain, no contrast",MedStar Southern Hospital Center,MedStar Health,470.77,470.77,1
+70551,"MRI brain, no contrast",Holy Cross Hospital-Silver Spring,Holy Cross Health,478.1,478.1,1
+70551,"MRI brain, no contrast","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,491.6,491.6,1
+70551,"MRI brain, no contrast",TidalHealth Peninsula,TidalHealth,501.39,501.39,1
+70551,"MRI brain, no contrast",Meritus Medical Center,Meritus,554.84,554.84,1
+70551,"MRI brain, no contrast",UM Capital Region Medical Center,Univ. of Maryland Medical System,556.16,556.16,1
+70551,"MRI brain, no contrast",MedStar Harbor Hospital,MedStar Health,557.21,557.21,1
+70551,"MRI brain, no contrast",Atlantic General Hospital,Atlantic General,568.51,568.51,1
+70551,"MRI brain, no contrast",Greater Baltimore Medical Center,GBMC,581.58,581.58,1
+70551,"MRI brain, no contrast",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,586.96,586.96,1
+70551,"MRI brain, no contrast",UM St. Joseph Medical Center,Univ. of Maryland Medical System,638.0,638.0,1
+70551,"MRI brain, no contrast",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,679.8,679.8,1
+70551,"MRI brain, no contrast",MedStar Union Memorial Hospital,MedStar Health,713.85,713.85,1
+70551,"MRI brain, no contrast",The Johns Hopkins Hospital,Johns Hopkins Medicine,722.25,722.25,1
+70551,"MRI brain, no contrast",MedStar Good Samaritan Hospital,MedStar Health,732.57,732.57,1
+70551,"MRI brain, no contrast",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,768.68,768.68,1
+70551,"MRI brain, no contrast",UMMC Midtown Campus,Univ. of Maryland Medical System,776.16,776.16,1
+70551,"MRI brain, no contrast",University of Maryland Medical Center,Univ. of Maryland Medical System,804.32,804.32,1
+70551,"MRI brain, no contrast",Luminis Health Doctors Community Medical Center,Luminis Health,874.09,874.09,1
+70551,"MRI brain, no contrast",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,1016.11,1016.11,1
+70551,"MRI brain, no contrast",MedStar Montgomery Medical Center,MedStar Health,1534.36,1534.36,1
+70551,"MRI brain, no contrast","Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,1764.06,1764.06,1
+71046,"X-ray chest, 2 views",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,76.65,76.65,1
+71046,"X-ray chest, 2 views",Suburban Hospital,Johns Hopkins Medicine,91.09,91.09,1
+71046,"X-ray chest, 2 views",UM St. Joseph Medical Center,Univ. of Maryland Medical System,93.15,93.15,1
+71046,"X-ray chest, 2 views","Frederick Health Hospital, Inc.",Frederick Health,99.14,99.14,1
+71046,"X-ray chest, 2 views",Greater Baltimore Medical Center,GBMC,103.7,103.7,1
+71046,"X-ray chest, 2 views",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,106.95,106.95,1
+71046,"X-ray chest, 2 views",MedStar St. Mary's Hospital,MedStar Health,107.67,107.67,1
+71046,"X-ray chest, 2 views",Holy Cross Germantown Hospital,Holy Cross Health,119.59,119.59,1
+71046,"X-ray chest, 2 views","Mercy Medical Center, Inc.",Mercy,125.3,125.3,1
+71046,"X-ray chest, 2 views",Holy Cross Hospital-Silver Spring,Holy Cross Health,125.79,125.79,1
+71046,"X-ray chest, 2 views",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,132.15,132.15,1
+71046,"X-ray chest, 2 views",Luminis Health Anne Arundel Medical Center,Luminis Health,132.8,132.8,1
+71046,"X-ray chest, 2 views",UM Capital Region Medical Center,Univ. of Maryland Medical System,145.0,145.0,1
+71046,"X-ray chest, 2 views",Meritus Medical Center,Meritus,158.95,158.95,1
+71046,"X-ray chest, 2 views",MedStar Southern Hospital Center,MedStar Health,162.61,162.61,1
+71046,"X-ray chest, 2 views",MedStar Harbor Hospital,MedStar Health,163.22,163.22,1
+71046,"X-ray chest, 2 views",University of Maryland Medical Center,Univ. of Maryland Medical System,163.9,163.9,1
+71046,"X-ray chest, 2 views",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,178.62,178.62,1
+71046,"X-ray chest, 2 views",Luminis Health Doctors Community Medical Center,Luminis Health,182.34,182.34,1
+71046,"X-ray chest, 2 views",UM Charles Regional Medical Center,Univ. of Maryland Medical System,183.35,183.35,1
+71046,"X-ray chest, 2 views",MedStar Good Samaritan Hospital,MedStar Health,185.77,185.77,1
+71046,"X-ray chest, 2 views",MedStar Franklin Square Medical Center,MedStar Health,190.27,190.27,1
+71046,"X-ray chest, 2 views",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,193.9,193.9,1
+71046,"X-ray chest, 2 views",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,210.76,210.76,1
+71046,"X-ray chest, 2 views",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,230.2,230.2,1
+71046,"X-ray chest, 2 views",MedStar Montgomery Medical Center,MedStar Health,232.35,232.35,1
+71046,"X-ray chest, 2 views",The Johns Hopkins Hospital,Johns Hopkins Medicine,233.21,233.21,1
+71046,"X-ray chest, 2 views",Atlantic General Hospital,Atlantic General,238.72,238.72,1
+71046,"X-ray chest, 2 views",MedStar Union Memorial Hospital,MedStar Health,247.35,247.35,1
+71046,"X-ray chest, 2 views",UMMC Midtown Campus,Univ. of Maryland Medical System,250.55,250.55,1
+71046,"X-ray chest, 2 views","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,348.18,108.81,2
+71046,"X-ray chest, 2 views","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,408.71,127.72,2
+71046,"X-ray chest, 2 views","Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,592.87,185.27,2
+72148,"MRI lumbar spine, no contrast",Suburban Hospital,Johns Hopkins Medicine,240.18,240.18,1
+72148,"MRI lumbar spine, no contrast",MedStar St. Mary's Hospital,MedStar Health,240.9,240.9,1
+72148,"MRI lumbar spine, no contrast",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,252.87,243.02,2
+72148,"MRI lumbar spine, no contrast","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,253.21,253.21,1
+72148,"MRI lumbar spine, no contrast",Luminis Health Anne Arundel Medical Center,Luminis Health,256.62,256.62,1
+72148,"MRI lumbar spine, no contrast",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,257.04,257.04,1
+72148,"MRI lumbar spine, no contrast",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,326.34,326.34,1
+72148,"MRI lumbar spine, no contrast",UM Charles Regional Medical Center,Univ. of Maryland Medical System,406.14,406.14,1
+72148,"MRI lumbar spine, no contrast",MedStar Franklin Square Medical Center,MedStar Health,407.05,407.05,1
+72148,"MRI lumbar spine, no contrast","Frederick Health Hospital, Inc.",Frederick Health,408.95,408.95,1
+72148,"MRI lumbar spine, no contrast","Mercy Medical Center, Inc.",Mercy,412.13,412.13,1
+72148,"MRI lumbar spine, no contrast",Holy Cross Germantown Hospital,Holy Cross Health,417.37,417.37,1
+72148,"MRI lumbar spine, no contrast",MedStar Southern Hospital Center,MedStar Health,449.37,449.37,1
+72148,"MRI lumbar spine, no contrast",Holy Cross Hospital-Silver Spring,Holy Cross Health,456.37,456.37,1
+72148,"MRI lumbar spine, no contrast","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,469.25,469.25,1
+72148,"MRI lumbar spine, no contrast",TidalHealth Peninsula,TidalHealth,478.6,478.6,1
+72148,"MRI lumbar spine, no contrast",Meritus Medical Center,Meritus,529.62,529.62,1
+72148,"MRI lumbar spine, no contrast",UM Capital Region Medical Center,Univ. of Maryland Medical System,530.88,530.88,1
+72148,"MRI lumbar spine, no contrast",MedStar Harbor Hospital,MedStar Health,531.88,531.88,1
+72148,"MRI lumbar spine, no contrast",Atlantic General Hospital,Atlantic General,542.67,542.67,1
+72148,"MRI lumbar spine, no contrast",Greater Baltimore Medical Center,GBMC,555.14,555.14,1
+72148,"MRI lumbar spine, no contrast",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,560.28,560.28,1
+72148,"MRI lumbar spine, no contrast",UM St. Joseph Medical Center,Univ. of Maryland Medical System,609.0,609.0,1
+72148,"MRI lumbar spine, no contrast",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,648.9,648.9,1
+72148,"MRI lumbar spine, no contrast",MedStar Union Memorial Hospital,MedStar Health,681.4,681.4,1
+72148,"MRI lumbar spine, no contrast",The Johns Hopkins Hospital,Johns Hopkins Medicine,689.45,689.45,1
+72148,"MRI lumbar spine, no contrast",MedStar Good Samaritan Hospital,MedStar Health,699.27,699.27,1
+72148,"MRI lumbar spine, no contrast",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,733.74,733.74,1
+72148,"MRI lumbar spine, no contrast",UMMC Midtown Campus,Univ. of Maryland Medical System,740.88,740.88,1
+72148,"MRI lumbar spine, no contrast",University of Maryland Medical Center,Univ. of Maryland Medical System,767.76,767.76,1
+72148,"MRI lumbar spine, no contrast",Luminis Health Doctors Community Medical Center,Luminis Health,834.36,834.36,1
+72148,"MRI lumbar spine, no contrast",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,969.92,969.92,1
+72148,"MRI lumbar spine, no contrast",MedStar Montgomery Medical Center,MedStar Health,1464.61,1464.61,1
+72148,"MRI lumbar spine, no contrast","Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,1683.87,1683.87,1
+73030,X-ray shoulder,Greater Baltimore Medical Center,GBMC,74.07,74.07,1
+73030,X-ray shoulder,UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,76.65,76.65,1
+73030,X-ray shoulder,Suburban Hospital,Johns Hopkins Medicine,91.09,91.09,1
+73030,X-ray shoulder,UM St. Joseph Medical Center,Univ. of Maryland Medical System,93.15,93.15,1
+73030,X-ray shoulder,"Frederick Health Hospital, Inc.",Frederick Health,99.14,99.14,1
+73030,X-ray shoulder,UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,106.95,106.95,1
+73030,X-ray shoulder,MedStar St. Mary's Hospital,MedStar Health,107.67,107.67,1
+73030,X-ray shoulder,"Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,108.81,108.81,1
+73030,X-ray shoulder,"Mercy Medical Center, Inc.",Mercy,125.3,125.3,1
+73030,X-ray shoulder,"Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,127.72,127.72,1
+73030,X-ray shoulder,UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,132.15,132.15,1
+73030,X-ray shoulder,Luminis Health Anne Arundel Medical Center,Luminis Health,132.8,132.8,1
+73030,X-ray shoulder,UM Capital Region Medical Center,Univ. of Maryland Medical System,145.0,145.0,1
+73030,X-ray shoulder,TidalHealth Peninsula,TidalHealth,153.53,153.53,1
+73030,X-ray shoulder,Meritus Medical Center,Meritus,158.95,158.95,1
+73030,X-ray shoulder,MedStar Southern Hospital Center,MedStar Health,162.61,162.61,1
+73030,X-ray shoulder,MedStar Harbor Hospital,MedStar Health,163.22,163.22,1
+73030,X-ray shoulder,University of Maryland Medical Center,Univ. of Maryland Medical System,163.9,163.9,1
+73030,X-ray shoulder,Atlantic General Hospital,Atlantic General,170.52,170.52,1
+73030,X-ray shoulder,Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,178.62,74.56,2
+73030,X-ray shoulder,Luminis Health Doctors Community Medical Center,Luminis Health,182.34,182.34,1
+73030,X-ray shoulder,UM Charles Regional Medical Center,Univ. of Maryland Medical System,183.35,183.35,1
+73030,X-ray shoulder,"Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,185.27,185.27,1
+73030,X-ray shoulder,MedStar Good Samaritan Hospital,MedStar Health,185.77,185.77,1
+73030,X-ray shoulder,MedStar Franklin Square Medical Center,MedStar Health,190.27,190.27,1
+73030,X-ray shoulder,UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,193.9,193.9,1
+73030,X-ray shoulder,Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,210.76,210.76,1
+73030,X-ray shoulder,UM Shore Medical Center at Easton,Univ. of Maryland Medical System,230.2,230.2,1
+73030,X-ray shoulder,MedStar Montgomery Medical Center,MedStar Health,232.35,232.35,1
+73030,X-ray shoulder,The Johns Hopkins Hospital,Johns Hopkins Medicine,233.21,233.21,1
+73030,X-ray shoulder,Holy Cross Germantown Hospital,Holy Cross Health,239.18,119.59,2
+73030,X-ray shoulder,MedStar Union Memorial Hospital,MedStar Health,247.35,247.35,1
+73030,X-ray shoulder,UMMC Midtown Campus,Univ. of Maryland Medical System,250.55,250.55,1
+73030,X-ray shoulder,Holy Cross Hospital-Silver Spring,Holy Cross Health,251.57,125.79,2
+73721,"MRI leg joint, no contrast",Suburban Hospital,Johns Hopkins Medicine,268.78,268.78,1
+73721,"MRI leg joint, no contrast",MedStar St. Mary's Hospital,MedStar Health,269.58,269.58,1
+73721,"MRI leg joint, no contrast","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,283.35,283.35,1
+73721,"MRI leg joint, no contrast",Luminis Health Anne Arundel Medical Center,Luminis Health,287.17,287.17,1
+73721,"MRI leg joint, no contrast",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,287.64,287.64,1
+73721,"MRI leg joint, no contrast",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,365.19,365.19,1
+73721,"MRI leg joint, no contrast",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,379.31,271.94,2
+73721,"MRI leg joint, no contrast",UM Charles Regional Medical Center,Univ. of Maryland Medical System,454.49,454.49,1
+73721,"MRI leg joint, no contrast",MedStar Franklin Square Medical Center,MedStar Health,455.51,455.51,1
+73721,"MRI leg joint, no contrast","Frederick Health Hospital, Inc.",Frederick Health,457.64,457.64,1
+73721,"MRI leg joint, no contrast","Mercy Medical Center, Inc.",Mercy,461.21,461.21,1
+73721,"MRI leg joint, no contrast",MedStar Southern Hospital Center,MedStar Health,502.87,502.87,1
+73721,"MRI leg joint, no contrast","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,525.11,525.11,1
+73721,"MRI leg joint, no contrast",TidalHealth Peninsula,TidalHealth,535.57,535.57,1
+73721,"MRI leg joint, no contrast",Meritus Medical Center,Meritus,592.67,592.67,1
+73721,"MRI leg joint, no contrast",UM Capital Region Medical Center,Univ. of Maryland Medical System,594.08,594.08,1
+73721,"MRI leg joint, no contrast",MedStar Harbor Hospital,MedStar Health,595.2,595.2,1
+73721,"MRI leg joint, no contrast",Atlantic General Hospital,Atlantic General,607.27,607.27,1
+73721,"MRI leg joint, no contrast",Greater Baltimore Medical Center,GBMC,621.23,621.23,1
+73721,"MRI leg joint, no contrast",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,626.98,626.98,1
+73721,"MRI leg joint, no contrast",UM St. Joseph Medical Center,Univ. of Maryland Medical System,681.5,681.5,1
+73721,"MRI leg joint, no contrast",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,726.15,726.15,1
+73721,"MRI leg joint, no contrast",MedStar Union Memorial Hospital,MedStar Health,762.52,762.52,1
+73721,"MRI leg joint, no contrast",The Johns Hopkins Hospital,Johns Hopkins Medicine,771.52,771.52,1
+73721,"MRI leg joint, no contrast",MedStar Good Samaritan Hospital,MedStar Health,782.52,782.52,1
+73721,"MRI leg joint, no contrast",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,821.09,821.09,1
+73721,"MRI leg joint, no contrast",UMMC Midtown Campus,Univ. of Maryland Medical System,829.08,829.08,1
+73721,"MRI leg joint, no contrast",University of Maryland Medical Center,Univ. of Maryland Medical System,859.16,859.16,1
+73721,"MRI leg joint, no contrast",Luminis Health Doctors Community Medical Center,Luminis Health,933.69,933.69,1
+73721,"MRI leg joint, no contrast",Holy Cross Germantown Hospital,Holy Cross Health,934.11,467.06,2
+73721,"MRI leg joint, no contrast",Holy Cross Hospital-Silver Spring,Holy Cross Health,1021.4,510.7,2
+73721,"MRI leg joint, no contrast",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,1085.39,1085.39,1
+73721,"MRI leg joint, no contrast",MedStar Montgomery Medical Center,MedStar Health,1638.97,1638.97,1
+73721,"MRI leg joint, no contrast","Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,1884.33,1884.33,1
+74177,"CT abdomen and pelvis, with contrast",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,157.48,157.48,1
+74177,"CT abdomen and pelvis, with contrast",MedStar St. Mary's Hospital,MedStar Health,180.75,180.75,1
+74177,"CT abdomen and pelvis, with contrast",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,184.14,184.14,1
+74177,"CT abdomen and pelvis, with contrast",Meritus Medical Center,Meritus,186.62,186.62,1
+74177,"CT abdomen and pelvis, with contrast",Suburban Hospital,Johns Hopkins Medicine,194.93,194.93,1
+74177,"CT abdomen and pelvis, with contrast",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,199.64,199.64,1
+74177,"CT abdomen and pelvis, with contrast",MedStar Montgomery Medical Center,MedStar Health,210.37,210.37,1
+74177,"CT abdomen and pelvis, with contrast",UM Capital Region Medical Center,Univ. of Maryland Medical System,211.42,211.42,1
+74177,"CT abdomen and pelvis, with contrast",MedStar Franklin Square Medical Center,MedStar Health,216.99,216.99,1
+74177,"CT abdomen and pelvis, with contrast",UM Charles Regional Medical Center,Univ. of Maryland Medical System,217.0,217.0,1
+74177,"CT abdomen and pelvis, with contrast",Luminis Health Anne Arundel Medical Center,Luminis Health,241.18,241.18,1
+74177,"CT abdomen and pelvis, with contrast",UM St. Joseph Medical Center,Univ. of Maryland Medical System,256.06,256.06,1
+74177,"CT abdomen and pelvis, with contrast",Luminis Health Doctors Community Medical Center,Luminis Health,257.49,257.49,1
+74177,"CT abdomen and pelvis, with contrast",MedStar Southern Hospital Center,MedStar Health,260.9,260.9,1
+74177,"CT abdomen and pelvis, with contrast","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,268.27,268.27,1
+74177,"CT abdomen and pelvis, with contrast",Greater Baltimore Medical Center,GBMC,288.85,288.85,1
+74177,"CT abdomen and pelvis, with contrast","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,296.26,296.26,1
+74177,"CT abdomen and pelvis, with contrast",University of Maryland Medical Center,Univ. of Maryland Medical System,311.86,311.86,1
+74177,"CT abdomen and pelvis, with contrast","Frederick Health Hospital, Inc.",Frederick Health,317.11,317.11,1
+74177,"CT abdomen and pelvis, with contrast",TidalHealth Peninsula,TidalHealth,318.61,318.61,1
+74177,"CT abdomen and pelvis, with contrast",MedStar Good Samaritan Hospital,MedStar Health,328.9,328.9,1
+74177,"CT abdomen and pelvis, with contrast",MedStar Harbor Hospital,MedStar Health,356.21,356.21,1
+74177,"CT abdomen and pelvis, with contrast",Atlantic General Hospital,Atlantic General,374.49,374.49,1
+74177,"CT abdomen and pelvis, with contrast",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,382.63,382.63,1
+74177,"CT abdomen and pelvis, with contrast",Holy Cross Hospital-Silver Spring,Holy Cross Health,394.44,394.44,1
+74177,"CT abdomen and pelvis, with contrast","Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,397.23,397.23,1
+74177,"CT abdomen and pelvis, with contrast",MedStar Union Memorial Hospital,MedStar Health,411.16,411.16,1
+74177,"CT abdomen and pelvis, with contrast",Holy Cross Germantown Hospital,Holy Cross Health,423.53,423.53,1
+74177,"CT abdomen and pelvis, with contrast","Mercy Medical Center, Inc.",Mercy,432.71,432.71,1
+74177,"CT abdomen and pelvis, with contrast",The Johns Hopkins Hospital,Johns Hopkins Medicine,439.1,439.1,1
+74177,"CT abdomen and pelvis, with contrast",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,502.67,332.72,3
+74177,"CT abdomen and pelvis, with contrast",UMMC Midtown Campus,Univ. of Maryland Medical System,672.7,672.7,1
+74177,"CT abdomen and pelvis, with contrast",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,765.08,765.08,1
+74177,"CT abdomen and pelvis, with contrast",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,820.26,820.26,1
+76700,Ultrasound abdomen,Greater Baltimore Medical Center,GBMC,340.74,340.74,1
+76700,Ultrasound abdomen,UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,352.59,352.59,1
+76700,Ultrasound abdomen,Suburban Hospital,Johns Hopkins Medicine,418.96,418.96,1
+76700,Ultrasound abdomen,UM St. Joseph Medical Center,Univ. of Maryland Medical System,428.49,428.49,1
+76700,Ultrasound abdomen,"Frederick Health Hospital, Inc.",Frederick Health,456.02,456.02,1
+76700,Ultrasound abdomen,UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,491.97,491.97,1
+76700,Ultrasound abdomen,MedStar St. Mary's Hospital,MedStar Health,495.28,495.28,1
+76700,Ultrasound abdomen,"Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,500.51,500.51,1
+76700,Ultrasound abdomen,Holy Cross Germantown Hospital,Holy Cross Health,550.12,550.12,1
+76700,Ultrasound abdomen,"Mercy Medical Center, Inc.",Mercy,576.36,576.36,1
+76700,Ultrasound abdomen,Holy Cross Hospital-Silver Spring,Holy Cross Health,578.62,578.62,1
+76700,Ultrasound abdomen,"Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,587.53,587.53,1
+76700,Ultrasound abdomen,UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,607.89,607.89,1
+76700,Ultrasound abdomen,Luminis Health Anne Arundel Medical Center,Luminis Health,610.88,610.88,1
+76700,Ultrasound abdomen,UM Capital Region Medical Center,Univ. of Maryland Medical System,667.0,667.0,1
+76700,Ultrasound abdomen,TidalHealth Peninsula,TidalHealth,706.22,706.22,1
+76700,Ultrasound abdomen,Meritus Medical Center,Meritus,731.17,731.17,1
+76700,Ultrasound abdomen,MedStar Southern Hospital Center,MedStar Health,748.0,748.0,1
+76700,Ultrasound abdomen,MedStar Harbor Hospital,MedStar Health,750.79,750.79,1
+76700,Ultrasound abdomen,University of Maryland Medical Center,Univ. of Maryland Medical System,753.94,753.94,1
+76700,Ultrasound abdomen,Atlantic General Hospital,Atlantic General,784.37,784.37,1
+76700,Ultrasound abdomen,Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,821.51,298.23,2
+76700,Ultrasound abdomen,Luminis Health Doctors Community Medical Center,Luminis Health,838.76,838.76,1
+76700,Ultrasound abdomen,UM Charles Regional Medical Center,Univ. of Maryland Medical System,843.41,843.41,1
+76700,Ultrasound abdomen,"Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,852.25,852.25,1
+76700,Ultrasound abdomen,MedStar Good Samaritan Hospital,MedStar Health,854.53,854.53,1
+76700,Ultrasound abdomen,MedStar Franklin Square Medical Center,MedStar Health,875.25,875.25,1
+76700,Ultrasound abdomen,UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,891.94,891.94,1
+76700,Ultrasound abdomen,Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,969.47,969.47,1
+76700,Ultrasound abdomen,UM Shore Medical Center at Easton,Univ. of Maryland Medical System,1058.92,1058.92,1
+76700,Ultrasound abdomen,MedStar Montgomery Medical Center,MedStar Health,1068.82,1068.82,1
+76700,Ultrasound abdomen,The Johns Hopkins Hospital,Johns Hopkins Medicine,1072.73,1072.73,1
+76700,Ultrasound abdomen,MedStar Union Memorial Hospital,MedStar Health,1137.83,1137.83,1
+76700,Ultrasound abdomen,UMMC Midtown Campus,Univ. of Maryland Medical System,1152.53,1152.53,1
+80048,Basic metabolic panel,Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,18.41,18.41,1
+80048,Basic metabolic panel,Luminis Health Anne Arundel Medical Center,Luminis Health,20.02,20.02,1
+80048,Basic metabolic panel,Greater Baltimore Medical Center,GBMC,20.88,20.88,1
+80048,Basic metabolic panel,"Frederick Health Hospital, Inc.",Frederick Health,22.48,22.48,1
+80048,Basic metabolic panel,Holy Cross Germantown Hospital,Holy Cross Health,22.97,22.97,1
+80048,Basic metabolic panel,Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,23.03,8.46,2
+80048,Basic metabolic panel,MedStar St. Mary's Hospital,MedStar Health,23.99,23.99,1
+80048,Basic metabolic panel,MedStar Franklin Square Medical Center,MedStar Health,24.04,24.04,1
+80048,Basic metabolic panel,Luminis Health Doctors Community Medical Center,Luminis Health,24.49,24.49,1
+80048,Basic metabolic panel,UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,25.85,25.85,1
+80048,Basic metabolic panel,UM St. Joseph Medical Center,Univ. of Maryland Medical System,26.73,26.73,1
+80048,Basic metabolic panel,"Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,26.98,26.98,1
+80048,Basic metabolic panel,"Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,27.19,27.19,1
+80048,Basic metabolic panel,UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,27.5,27.5,1
+80048,Basic metabolic panel,UM Charles Regional Medical Center,Univ. of Maryland Medical System,27.5,27.5,1
+80048,Basic metabolic panel,UM Capital Region Medical Center,Univ. of Maryland Medical System,28.05,28.05,1
+80048,Basic metabolic panel,Suburban Hospital,Johns Hopkins Medicine,28.16,28.16,1
+80048,Basic metabolic panel,The Johns Hopkins Hospital,Johns Hopkins Medicine,29.47,8.46,3
+80048,Basic metabolic panel,MedStar Montgomery Medical Center,MedStar Health,29.69,29.69,1
+80048,Basic metabolic panel,TidalHealth Peninsula,TidalHealth,30.81,30.81,1
+80048,Basic metabolic panel,MedStar Southern Hospital Center,MedStar Health,32.26,32.26,1
+80048,Basic metabolic panel,Holy Cross Hospital-Silver Spring,Holy Cross Health,32.31,32.31,1
+80048,Basic metabolic panel,MedStar Harbor Hospital,MedStar Health,32.72,32.72,1
+80048,Basic metabolic panel,MedStar Good Samaritan Hospital,MedStar Health,32.96,32.96,1
+80048,Basic metabolic panel,UMMC Midtown Campus,Univ. of Maryland Medical System,33.44,33.44,1
+80048,Basic metabolic panel,Atlantic General Hospital,Atlantic General,34.43,34.43,1
+80048,Basic metabolic panel,University of Maryland Medical Center,Univ. of Maryland Medical System,34.98,26.84,3
+80048,Basic metabolic panel,"Mercy Medical Center, Inc.",Mercy,35.99,35.99,1
+80048,Basic metabolic panel,MedStar Union Memorial Hospital,MedStar Health,36.5,36.5,1
+80048,Basic metabolic panel,Meritus Medical Center,Meritus,36.63,36.63,1
+80048,Basic metabolic panel,UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,36.74,36.74,1
+80048,Basic metabolic panel,"Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,40.06,40.06,1
+80048,Basic metabolic panel,UM Shore Medical Center at Easton,Univ. of Maryland Medical System,42.35,42.35,1
+80048,Basic metabolic panel,UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,90.86,90.86,1
+80053,Comprehensive metabolic panel,Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,25.06,25.06,1
+80053,Comprehensive metabolic panel,Greater Baltimore Medical Center,GBMC,26.08,26.08,1
+80053,Comprehensive metabolic panel,Luminis Health Anne Arundel Medical Center,Luminis Health,27.3,27.3,1
+80053,Comprehensive metabolic panel,"Frederick Health Hospital, Inc.",Frederick Health,30.66,30.66,1
+80053,Comprehensive metabolic panel,Holy Cross Germantown Hospital,Holy Cross Health,31.32,31.32,1
+80053,Comprehensive metabolic panel,Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,31.4,10.56,2
+80053,Comprehensive metabolic panel,MedStar St. Mary's Hospital,MedStar Health,32.72,32.72,1
+80053,Comprehensive metabolic panel,MedStar Franklin Square Medical Center,MedStar Health,32.78,32.78,1
+80053,Comprehensive metabolic panel,Luminis Health Doctors Community Medical Center,Luminis Health,33.4,33.4,1
+80053,Comprehensive metabolic panel,UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,35.25,35.25,1
+80053,Comprehensive metabolic panel,UM St. Joseph Medical Center,Univ. of Maryland Medical System,36.45,36.45,1
+80053,Comprehensive metabolic panel,"Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,36.79,36.79,1
+80053,Comprehensive metabolic panel,"Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,37.08,37.08,1
+80053,Comprehensive metabolic panel,UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,37.5,37.5,1
+80053,Comprehensive metabolic panel,UM Charles Regional Medical Center,Univ. of Maryland Medical System,37.5,37.5,1
+80053,Comprehensive metabolic panel,UM Capital Region Medical Center,Univ. of Maryland Medical System,38.25,38.25,1
+80053,Comprehensive metabolic panel,Suburban Hospital,Johns Hopkins Medicine,38.4,38.4,1
+80053,Comprehensive metabolic panel,The Johns Hopkins Hospital,Johns Hopkins Medicine,40.19,10.56,3
+80053,Comprehensive metabolic panel,MedStar Montgomery Medical Center,MedStar Health,40.49,40.49,1
+80053,Comprehensive metabolic panel,TidalHealth Peninsula,TidalHealth,42.01,42.01,1
+80053,Comprehensive metabolic panel,MedStar Southern Hospital Center,MedStar Health,44.0,44.0,1
+80053,Comprehensive metabolic panel,Holy Cross Hospital-Silver Spring,Holy Cross Health,44.05,44.05,1
+80053,Comprehensive metabolic panel,MedStar Harbor Hospital,MedStar Health,44.62,44.62,1
+80053,Comprehensive metabolic panel,MedStar Good Samaritan Hospital,MedStar Health,44.95,44.95,1
+80053,Comprehensive metabolic panel,UMMC Midtown Campus,Univ. of Maryland Medical System,45.6,45.6,1
+80053,Comprehensive metabolic panel,Atlantic General Hospital,Atlantic General,46.95,46.95,1
+80053,Comprehensive metabolic panel,University of Maryland Medical Center,Univ. of Maryland Medical System,47.7,36.6,3
+80053,Comprehensive metabolic panel,"Mercy Medical Center, Inc.",Mercy,49.04,49.04,1
+80053,Comprehensive metabolic panel,MedStar Union Memorial Hospital,MedStar Health,49.77,49.77,1
+80053,Comprehensive metabolic panel,Meritus Medical Center,Meritus,49.95,49.95,1
+80053,Comprehensive metabolic panel,UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,50.1,50.1,1
+80053,Comprehensive metabolic panel,"Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,54.63,54.63,1
+80053,Comprehensive metabolic panel,UM Shore Medical Center at Easton,Univ. of Maryland Medical System,57.75,57.75,1
+80053,Comprehensive metabolic panel,UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,123.9,123.9,1
+81001,Urinalysis,Greater Baltimore Medical Center,GBMC,7.84,7.84,1
+81001,Urinalysis,Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,15.02,15.02,1
+81001,Urinalysis,Luminis Health Anne Arundel Medical Center,Luminis Health,16.38,16.38,1
+81001,Urinalysis,Holy Cross Germantown Hospital,Holy Cross Health,18.79,18.79,1
+81001,Urinalysis,Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,18.84,3.17,2
+81001,Urinalysis,MedStar St. Mary's Hospital,MedStar Health,19.63,19.63,1
+81001,Urinalysis,MedStar Franklin Square Medical Center,MedStar Health,19.67,19.67,1
+81001,Urinalysis,Luminis Health Doctors Community Medical Center,Luminis Health,20.04,20.04,1
+81001,Urinalysis,UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,21.15,21.15,1
+81001,Urinalysis,UM St. Joseph Medical Center,Univ. of Maryland Medical System,21.87,21.87,1
+81001,Urinalysis,"Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,22.07,22.07,1
+81001,Urinalysis,"Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,22.25,22.25,1
+81001,Urinalysis,UM Charles Regional Medical Center,Univ. of Maryland Medical System,22.5,22.5,1
+81001,Urinalysis,UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,22.5,22.5,1
+81001,Urinalysis,UM Capital Region Medical Center,Univ. of Maryland Medical System,22.95,22.95,1
+81001,Urinalysis,Suburban Hospital,Johns Hopkins Medicine,23.0,23.0,1
+81001,Urinalysis,The Johns Hopkins Hospital,Johns Hopkins Medicine,24.11,3.17,3
+81001,Urinalysis,MedStar Montgomery Medical Center,MedStar Health,24.29,24.29,1
+81001,Urinalysis,TidalHealth Peninsula,TidalHealth,25.2,25.2,1
+81001,Urinalysis,MedStar Southern Hospital Center,MedStar Health,26.4,26.4,1
+81001,Urinalysis,Holy Cross Hospital-Silver Spring,Holy Cross Health,26.43,26.43,1
+81001,Urinalysis,MedStar Harbor Hospital,MedStar Health,26.77,26.77,1
+81001,Urinalysis,MedStar Good Samaritan Hospital,MedStar Health,26.97,26.97,1
+81001,Urinalysis,UMMC Midtown Campus,Univ. of Maryland Medical System,27.36,27.36,1
+81001,Urinalysis,Atlantic General Hospital,Atlantic General,28.17,28.17,1
+81001,Urinalysis,University of Maryland Medical Center,Univ. of Maryland Medical System,28.62,21.96,3
+81001,Urinalysis,"Mercy Medical Center, Inc.",Mercy,29.43,29.43,1
+81001,Urinalysis,MedStar Union Memorial Hospital,MedStar Health,29.86,29.86,1
+81001,Urinalysis,Meritus Medical Center,Meritus,29.97,29.97,1
+81001,Urinalysis,UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,30.06,30.06,1
+81001,Urinalysis,"Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,32.78,32.78,1
+81001,Urinalysis,UM Shore Medical Center at Easton,Univ. of Maryland Medical System,34.65,34.65,1
+81001,Urinalysis,UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,74.34,74.34,1
+84443,Thyroid test (TSH),Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,25.06,25.06,1
+84443,Thyroid test (TSH),Luminis Health Anne Arundel Medical Center,Luminis Health,27.3,27.3,1
+84443,Thyroid test (TSH),"Frederick Health Hospital, Inc.",Frederick Health,30.66,30.66,1
+84443,Thyroid test (TSH),Holy Cross Germantown Hospital,Holy Cross Health,31.32,31.32,1
+84443,Thyroid test (TSH),Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,31.4,16.8,2
+84443,Thyroid test (TSH),MedStar St. Mary's Hospital,MedStar Health,32.72,32.72,1
+84443,Thyroid test (TSH),MedStar Franklin Square Medical Center,MedStar Health,32.78,32.78,1
+84443,Thyroid test (TSH),Luminis Health Doctors Community Medical Center,Luminis Health,33.4,33.4,1
+84443,Thyroid test (TSH),Greater Baltimore Medical Center,GBMC,34.86,34.86,1
+84443,Thyroid test (TSH),UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,35.25,35.25,1
+84443,Thyroid test (TSH),UM St. Joseph Medical Center,Univ. of Maryland Medical System,36.45,36.45,1
+84443,Thyroid test (TSH),"Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,36.79,36.79,1
+84443,Thyroid test (TSH),"Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,37.08,37.08,1
+84443,Thyroid test (TSH),UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,37.5,37.5,1
+84443,Thyroid test (TSH),UM Charles Regional Medical Center,Univ. of Maryland Medical System,37.5,37.5,1
+84443,Thyroid test (TSH),UM Capital Region Medical Center,Univ. of Maryland Medical System,38.25,38.25,1
+84443,Thyroid test (TSH),Suburban Hospital,Johns Hopkins Medicine,38.37,38.37,1
+84443,Thyroid test (TSH),The Johns Hopkins Hospital,Johns Hopkins Medicine,40.19,16.8,3
+84443,Thyroid test (TSH),MedStar Montgomery Medical Center,MedStar Health,40.49,40.49,1
+84443,Thyroid test (TSH),TidalHealth Peninsula,TidalHealth,42.01,42.01,1
+84443,Thyroid test (TSH),MedStar Southern Hospital Center,MedStar Health,44.0,44.0,1
+84443,Thyroid test (TSH),Holy Cross Hospital-Silver Spring,Holy Cross Health,44.05,44.05,1
+84443,Thyroid test (TSH),MedStar Harbor Hospital,MedStar Health,44.62,44.62,1
+84443,Thyroid test (TSH),MedStar Good Samaritan Hospital,MedStar Health,44.95,44.95,1
+84443,Thyroid test (TSH),UMMC Midtown Campus,Univ. of Maryland Medical System,45.6,45.6,1
+84443,Thyroid test (TSH),Atlantic General Hospital,Atlantic General,46.95,46.95,1
+84443,Thyroid test (TSH),University of Maryland Medical Center,Univ. of Maryland Medical System,47.7,36.6,3
+84443,Thyroid test (TSH),"Mercy Medical Center, Inc.",Mercy,49.04,49.04,1
+84443,Thyroid test (TSH),MedStar Union Memorial Hospital,MedStar Health,49.77,49.77,1
+84443,Thyroid test (TSH),Meritus Medical Center,Meritus,49.95,49.95,1
+84443,Thyroid test (TSH),UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,50.1,50.1,1
+84443,Thyroid test (TSH),"Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,54.63,54.63,1
+84443,Thyroid test (TSH),UM Shore Medical Center at Easton,Univ. of Maryland Medical System,57.75,57.75,1
+84443,Thyroid test (TSH),UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,123.9,123.9,1
+85025,Complete blood count,Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,16.72,16.72,1
+85025,Complete blood count,Luminis Health Anne Arundel Medical Center,Luminis Health,18.2,18.2,1
+85025,Complete blood count,Greater Baltimore Medical Center,GBMC,19.18,19.18,1
+85025,Complete blood count,"Frederick Health Hospital, Inc.",Frederick Health,20.44,20.3,2
+85025,Complete blood count,Holy Cross Germantown Hospital,Holy Cross Health,20.88,20.88,1
+85025,Complete blood count,Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,20.93,7.77,2
+85025,Complete blood count,MedStar St. Mary's Hospital,MedStar Health,21.81,21.81,1
+85025,Complete blood count,MedStar Franklin Square Medical Center,MedStar Health,21.86,21.86,1
+85025,Complete blood count,Luminis Health Doctors Community Medical Center,Luminis Health,22.26,22.26,1
+85025,Complete blood count,UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,23.5,23.5,1
+85025,Complete blood count,UM St. Joseph Medical Center,Univ. of Maryland Medical System,24.3,24.3,1
+85025,Complete blood count,"Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,24.52,24.52,1
+85025,Complete blood count,"Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,24.72,24.72,1
+85025,Complete blood count,UM Charles Regional Medical Center,Univ. of Maryland Medical System,25.0,25.0,1
+85025,Complete blood count,UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,25.0,25.0,1
+85025,Complete blood count,UM Capital Region Medical Center,Univ. of Maryland Medical System,25.5,25.5,1
+85025,Complete blood count,Suburban Hospital,Johns Hopkins Medicine,25.6,25.6,1
+85025,Complete blood count,The Johns Hopkins Hospital,Johns Hopkins Medicine,26.8,7.77,3
+85025,Complete blood count,MedStar Montgomery Medical Center,MedStar Health,26.99,26.99,1
+85025,Complete blood count,TidalHealth Peninsula,TidalHealth,28.0,28.0,1
+85025,Complete blood count,MedStar Southern Hospital Center,MedStar Health,29.33,29.33,1
+85025,Complete blood count,Holy Cross Hospital-Silver Spring,Holy Cross Health,29.37,29.37,1
+85025,Complete blood count,MedStar Harbor Hospital,MedStar Health,29.75,29.75,1
+85025,Complete blood count,MedStar Good Samaritan Hospital,MedStar Health,29.97,29.97,1
+85025,Complete blood count,UMMC Midtown Campus,Univ. of Maryland Medical System,30.4,30.4,1
+85025,Complete blood count,Atlantic General Hospital,Atlantic General,31.3,31.3,1
+85025,Complete blood count,University of Maryland Medical Center,Univ. of Maryland Medical System,31.8,24.4,3
+85025,Complete blood count,"Mercy Medical Center, Inc.",Mercy,32.72,32.72,1
+85025,Complete blood count,MedStar Union Memorial Hospital,MedStar Health,33.18,33.18,1
+85025,Complete blood count,Meritus Medical Center,Meritus,33.3,33.3,1
+85025,Complete blood count,UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,33.4,33.4,1
+85025,Complete blood count,"Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,36.42,36.42,1
+85025,Complete blood count,UM Shore Medical Center at Easton,Univ. of Maryland Medical System,38.5,38.5,1
+85025,Complete blood count,UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,82.6,82.6,1
+93005,ECG tracing,MedStar St. Mary's Hospital,MedStar Health,23.92,23.92,1
+93005,ECG tracing,MedStar Franklin Square Medical Center,MedStar Health,27.44,27.44,1
+93005,ECG tracing,UM Charles Regional Medical Center,Univ. of Maryland Medical System,28.32,28.32,1
+93005,ECG tracing,Greater Baltimore Medical Center,GBMC,28.77,28.77,1
+93005,ECG tracing,Luminis Health Anne Arundel Medical Center,Luminis Health,32.76,32.76,1
+93005,ECG tracing,Meritus Medical Center,Meritus,34.08,34.08,1
+93005,ECG tracing,Holy Cross Germantown Hospital,Holy Cross Health,34.33,34.33,1
+93005,ECG tracing,"Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,35.63,35.63,1
+93005,ECG tracing,"Frederick Health Hospital, Inc.",Frederick Health,41.6,41.6,1
+93005,ECG tracing,Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,41.88,4.97,2
+93005,ECG tracing,"Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,44.45,44.45,1
+93005,ECG tracing,Holy Cross Hospital-Silver Spring,Holy Cross Health,45.31,45.31,1
+93005,ECG tracing,MedStar Montgomery Medical Center,MedStar Health,48.7,48.7,1
+93005,ECG tracing,MedStar Southern Hospital Center,MedStar Health,48.75,48.75,1
+93005,ECG tracing,TidalHealth Peninsula,TidalHealth,52.16,52.16,1
+93005,ECG tracing,MedStar Harbor Hospital,MedStar Health,55.52,55.52,1
+93005,ECG tracing,MedStar Good Samaritan Hospital,MedStar Health,56.78,56.78,1
+93005,ECG tracing,UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,58.2,58.2,1
+93005,ECG tracing,Atlantic General Hospital,Atlantic General,58.56,58.56,1
+93005,ECG tracing,UM St. Joseph Medical Center,Univ. of Maryland Medical System,62.4,62.4,1
+93005,ECG tracing,Suburban Hospital,Johns Hopkins Medicine,63.44,63.44,1
+93005,ECG tracing,"Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,66.51,66.51,1
+93005,ECG tracing,MedStar Union Memorial Hospital,MedStar Health,73.15,73.15,1
+93005,ECG tracing,Luminis Health Doctors Community Medical Center,Luminis Health,78.32,78.32,1
+93005,ECG tracing,University of Maryland Medical Center,Univ. of Maryland Medical System,78.48,65.52,2
+93005,ECG tracing,"Mercy Medical Center, Inc.",Mercy,79.82,79.82,1
+93005,ECG tracing,UM Capital Region Medical Center,Univ. of Maryland Medical System,88.08,88.08,1
+93005,ECG tracing,UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,89.76,89.76,1
+93005,ECG tracing,UMMC Midtown Campus,Univ. of Maryland Medical System,108.36,108.36,1
+93005,ECG tracing,The Johns Hopkins Hospital,Johns Hopkins Medicine,131.37,131.37,1
+93005,ECG tracing,UM Shore Medical Center at Easton,Univ. of Maryland Medical System,155.64,155.64,1
+93005,ECG tracing,Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,192.87,192.87,1
+93005,ECG tracing,UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,236.16,236.16,1
+93005,ECG tracing,UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,240.6,240.6,1
+99213,"Clinic visit, established, level 3",MedStar Harbor Hospital,MedStar Health,118.62,118.62,1
+99213,"Clinic visit, established, level 3","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,122.36,122.36,1
+99213,"Clinic visit, established, level 3","Mercy Medical Center, Inc.",Mercy,127.0,127.0,1
+99213,"Clinic visit, established, level 3",UM Charles Regional Medical Center,Univ. of Maryland Medical System,131.44,131.44,1
+99213,"Clinic visit, established, level 3",Atlantic General Hospital,Atlantic General,132.21,132.21,1
+99213,"Clinic visit, established, level 3","Frederick Health Hospital, Inc.",Frederick Health,139.87,139.87,1
+99213,"Clinic visit, established, level 3",TidalHealth Peninsula,TidalHealth,141.07,141.07,1
+99213,"Clinic visit, established, level 3",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,170.72,170.72,1
+99213,"Clinic visit, established, level 3",Meritus Medical Center,Meritus,174.88,174.88,1
+99213,"Clinic visit, established, level 3",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,185.12,185.12,1
+99213,"Clinic visit, established, level 3",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,190.13,93.08,2
+99213,"Clinic visit, established, level 3",MedStar St. Mary's Hospital,MedStar Health,194.52,194.52,1
+99213,"Clinic visit, established, level 3",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,210.12,210.12,1
+99213,"Clinic visit, established, level 3","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,211.33,211.33,1
+99213,"Clinic visit, established, level 3",Luminis Health Anne Arundel Medical Center,Luminis Health,214.6,214.6,1
+99213,"Clinic visit, established, level 3",MedStar Southern Hospital Center,MedStar Health,216.53,216.53,1
+99213,"Clinic visit, established, level 3",Greater Baltimore Medical Center,GBMC,218.02,218.02,1
+99213,"Clinic visit, established, level 3",UM St. Joseph Medical Center,Univ. of Maryland Medical System,218.8,218.8,1
+99213,"Clinic visit, established, level 3",UM Capital Region Medical Center,Univ. of Maryland Medical System,238.64,238.64,1
+99213,"Clinic visit, established, level 3",University of Maryland Medical Center,Univ. of Maryland Medical System,239.2,101.28,5
+99213,"Clinic visit, established, level 3",MedStar Union Memorial Hospital,MedStar Health,250.62,250.62,1
+99213,"Clinic visit, established, level 3",The Johns Hopkins Hospital,Johns Hopkins Medicine,257.64,96.39,4
+99213,"Clinic visit, established, level 3",MedStar Good Samaritan Hospital,MedStar Health,257.94,257.94,1
+99213,"Clinic visit, established, level 3",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,264.22,97.02,3
+99213,"Clinic visit, established, level 3",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,273.36,273.36,1
+99213,"Clinic visit, established, level 3",MedStar Franklin Square Medical Center,MedStar Health,274.55,170.06,2
+99213,"Clinic visit, established, level 3",Suburban Hospital,Johns Hopkins Medicine,298.1,298.1,1
+99213,"Clinic visit, established, level 3",UMMC Midtown Campus,Univ. of Maryland Medical System,324.88,124.0,2
+99213,"Clinic visit, established, level 3",MedStar Montgomery Medical Center,MedStar Health,326.3,326.3,1
+99213,"Clinic visit, established, level 3",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,342.96,342.96,1
+99213,"Clinic visit, established, level 3",Luminis Health Doctors Community Medical Center,Luminis Health,379.81,379.81,1
+99214,"Clinic visit, established, level 4",MedStar Harbor Hospital,MedStar Health,148.27,148.27,1
+99214,"Clinic visit, established, level 4","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,152.95,152.95,1
+99214,"Clinic visit, established, level 4","Mercy Medical Center, Inc.",Mercy,158.75,158.75,1
+99214,"Clinic visit, established, level 4",UM Charles Regional Medical Center,Univ. of Maryland Medical System,164.3,164.3,1
+99214,"Clinic visit, established, level 4",Atlantic General Hospital,Atlantic General,165.25,165.25,1
+99214,"Clinic visit, established, level 4","Frederick Health Hospital, Inc.",Frederick Health,174.84,174.84,1
+99214,"Clinic visit, established, level 4",TidalHealth Peninsula,TidalHealth,176.34,176.34,1
+99214,"Clinic visit, established, level 4",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,213.4,213.4,1
+99214,"Clinic visit, established, level 4",Meritus Medical Center,Meritus,218.6,218.6,1
+99214,"Clinic visit, established, level 4",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,231.4,231.4,1
+99214,"Clinic visit, established, level 4",MedStar St. Mary's Hospital,MedStar Health,243.15,243.15,1
+99214,"Clinic visit, established, level 4",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,262.65,262.65,1
+99214,"Clinic visit, established, level 4","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,264.16,264.16,1
+99214,"Clinic visit, established, level 4",Luminis Health Anne Arundel Medical Center,Luminis Health,268.25,268.25,1
+99214,"Clinic visit, established, level 4",MedStar Southern Hospital Center,MedStar Health,270.72,270.72,1
+99214,"Clinic visit, established, level 4",Greater Baltimore Medical Center,GBMC,272.52,272.52,1
+99214,"Clinic visit, established, level 4",UM St. Joseph Medical Center,Univ. of Maryland Medical System,273.5,273.5,1
+99214,"Clinic visit, established, level 4",UM Capital Region Medical Center,Univ. of Maryland Medical System,298.3,298.3,1
+99214,"Clinic visit, established, level 4",University of Maryland Medical Center,Univ. of Maryland Medical System,299.0,126.6,5
+99214,"Clinic visit, established, level 4",MedStar Union Memorial Hospital,MedStar Health,313.26,313.26,1
+99214,"Clinic visit, established, level 4",MedStar Good Samaritan Hospital,MedStar Health,322.44,322.44,1
+99214,"Clinic visit, established, level 4",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,330.27,136.43,3
+99214,"Clinic visit, established, level 4",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,341.7,341.7,1
+99214,"Clinic visit, established, level 4",MedStar Franklin Square Medical Center,MedStar Health,343.14,212.57,2
+99214,"Clinic visit, established, level 4",Suburban Hospital,Johns Hopkins Medicine,372.64,372.64,1
+99214,"Clinic visit, established, level 4",UMMC Midtown Campus,Univ. of Maryland Medical System,406.1,155.0,2
+99214,"Clinic visit, established, level 4",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,407.43,116.36,2
+99214,"Clinic visit, established, level 4",MedStar Montgomery Medical Center,MedStar Health,407.9,407.9,1
+99214,"Clinic visit, established, level 4",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,428.7,428.7,1
+99214,"Clinic visit, established, level 4",Luminis Health Doctors Community Medical Center,Luminis Health,474.77,474.77,1
+99214,"Clinic visit, established, level 4",The Johns Hopkins Hospital,Johns Hopkins Medicine,487.13,120.47,4
+99283,"ER visit, level 3",UM Charles Regional Medical Center,Univ. of Maryland Medical System,200.46,200.46,1
+99283,"ER visit, level 3",UM St. Joseph Medical Center,Univ. of Maryland Medical System,215.48,215.48,1
+99283,"ER visit, level 3",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,221.08,221.08,1
+99283,"ER visit, level 3",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,235.64,235.64,1
+99283,"ER visit, level 3",MedStar Harbor Hospital,MedStar Health,241.1,241.1,1
+99283,"ER visit, level 3",Meritus Medical Center,Meritus,242.72,242.72,1
+99283,"ER visit, level 3",TidalHealth Peninsula,TidalHealth,245.98,245.98,1
+99283,"ER visit, level 3","Frederick Health Hospital, Inc.",Frederick Health,251.43,251.43,1
+99283,"ER visit, level 3",Luminis Health Doctors Community Medical Center,Luminis Health,251.84,251.84,1
+99283,"ER visit, level 3",MedStar Franklin Square Medical Center,MedStar Health,252.12,252.12,1
+99283,"ER visit, level 3",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,252.32,252.32,1
+99283,"ER visit, level 3",Holy Cross Germantown Hospital,Holy Cross Health,261.41,261.41,1
+99283,"ER visit, level 3",Atlantic General Hospital,Atlantic General,264.04,264.04,1
+99283,"ER visit, level 3",Greater Baltimore Medical Center,GBMC,268.05,268.05,1
+99283,"ER visit, level 3",Holy Cross Hospital-Silver Spring,Holy Cross Health,276.16,276.16,1
+99283,"ER visit, level 3",MedStar Union Memorial Hospital,MedStar Health,278.87,278.87,1
+99283,"ER visit, level 3",MedStar Southern Hospital Center,MedStar Health,288.91,288.91,1
+99283,"ER visit, level 3","Mercy Medical Center, Inc.",Mercy,290.1,290.1,1
+99283,"ER visit, level 3",Luminis Health Anne Arundel Medical Center,Luminis Health,294.66,294.66,1
+99283,"ER visit, level 3","Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,297.43,297.43,1
+99283,"ER visit, level 3",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,301.78,301.78,1
+99283,"ER visit, level 3",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,301.78,301.78,1
+99283,"ER visit, level 3",MedStar St. Mary's Hospital,MedStar Health,303.38,303.38,1
+99283,"ER visit, level 3",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,311.13,230.17,2
+99283,"ER visit, level 3","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,313.95,313.95,1
+99283,"ER visit, level 3",MedStar Good Samaritan Hospital,MedStar Health,317.01,317.01,1
+99283,"ER visit, level 3",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,321.33,321.33,1
+99283,"ER visit, level 3",MedStar Montgomery Medical Center,MedStar Health,334.41,334.41,1
+99283,"ER visit, level 3","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,343.4,343.4,1
+99283,"ER visit, level 3",UM Capital Region Medical Center,Univ. of Maryland Medical System,352.58,352.58,1
+99283,"ER visit, level 3",Suburban Hospital,Johns Hopkins Medicine,374.82,374.82,1
+99283,"ER visit, level 3",UMMC Midtown Campus,Univ. of Maryland Medical System,391.66,391.66,1
+99283,"ER visit, level 3",University of Maryland Medical Center,Univ. of Maryland Medical System,481.32,312.46,2
+99283,"ER visit, level 3",The Johns Hopkins Hospital,Johns Hopkins Medicine,502.0,502.0,1
+99284,"ER visit, level 4",UM Charles Regional Medical Center,Univ. of Maryland Medical System,400.92,400.92,1
+99284,"ER visit, level 4",UM St. Joseph Medical Center,Univ. of Maryland Medical System,430.96,430.96,1
+99284,"ER visit, level 4",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,442.16,442.16,1
+99284,"ER visit, level 4",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,471.28,471.28,1
+99284,"ER visit, level 4",MedStar Harbor Hospital,MedStar Health,482.2,482.2,1
+99284,"ER visit, level 4",Meritus Medical Center,Meritus,485.44,485.44,1
+99284,"ER visit, level 4",TidalHealth Peninsula,TidalHealth,491.97,491.97,1
+99284,"ER visit, level 4","Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,495.72,495.72,1
+99284,"ER visit, level 4","Frederick Health Hospital, Inc.",Frederick Health,502.86,502.86,1
+99284,"ER visit, level 4",Luminis Health Doctors Community Medical Center,Luminis Health,503.68,503.68,1
+99284,"ER visit, level 4",MedStar Franklin Square Medical Center,MedStar Health,504.25,504.25,1
+99284,"ER visit, level 4",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,504.64,504.64,1
+99284,"ER visit, level 4",Holy Cross Germantown Hospital,Holy Cross Health,522.83,522.83,1
+99284,"ER visit, level 4","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,523.24,523.24,1
+99284,"ER visit, level 4",Atlantic General Hospital,Atlantic General,528.07,528.07,1
+99284,"ER visit, level 4",Greater Baltimore Medical Center,GBMC,536.11,536.11,1
+99284,"ER visit, level 4",Holy Cross Hospital-Silver Spring,Holy Cross Health,552.33,552.33,1
+99284,"ER visit, level 4",MedStar Union Memorial Hospital,MedStar Health,557.74,557.74,1
+99284,"ER visit, level 4","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,572.33,572.33,1
+99284,"ER visit, level 4",MedStar Southern Hospital Center,MedStar Health,577.78,577.78,1
+99284,"ER visit, level 4",Luminis Health Anne Arundel Medical Center,Luminis Health,589.32,589.32,1
+99284,"ER visit, level 4",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,603.56,603.56,1
+99284,"ER visit, level 4",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,603.56,603.56,1
+99284,"ER visit, level 4",MedStar St. Mary's Hospital,MedStar Health,606.74,606.74,1
+99284,"ER visit, level 4",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,622.24,506.37,2
+99284,"ER visit, level 4",MedStar Good Samaritan Hospital,MedStar Health,634.02,634.02,1
+99284,"ER visit, level 4",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,642.66,642.66,1
+99284,"ER visit, level 4",MedStar Montgomery Medical Center,MedStar Health,668.82,668.82,1
+99284,"ER visit, level 4",UM Capital Region Medical Center,Univ. of Maryland Medical System,705.16,705.16,1
+99284,"ER visit, level 4","Mercy Medical Center, Inc.",Mercy,727.4,580.17,2
+99284,"ER visit, level 4",Suburban Hospital,Johns Hopkins Medicine,749.6,749.6,1
+99284,"ER visit, level 4",UMMC Midtown Campus,Univ. of Maryland Medical System,783.32,783.32,1
+99284,"ER visit, level 4",University of Maryland Medical Center,Univ. of Maryland Medical System,962.64,624.92,2
+99284,"ER visit, level 4",The Johns Hopkins Hospital,Johns Hopkins Medicine,1003.93,1003.93,1
+99285,"ER visit, level 5",UM Charles Regional Medical Center,Univ. of Maryland Medical System,701.61,701.61,1
+99285,"ER visit, level 5",UM St. Joseph Medical Center,Univ. of Maryland Medical System,754.18,754.18,1
+99285,"ER visit, level 5",UM Baltimore Washington Medical Center,Univ. of Maryland Medical System,773.78,773.78,1
+99285,"ER visit, level 5","Adventist HealthCare Fort Washington Medical Center, Inc.",Adventist HealthCare,793.15,793.15,1
+99285,"ER visit, level 5",UM Shore Medical Center at Cambridge,Univ. of Maryland Medical System,824.74,824.74,1
+99285,"ER visit, level 5","Adventist HealthCare, Inc. d.b.a. Adventist HealthCare Shady Grove Medical Center",Adventist HealthCare,837.19,837.19,1
+99285,"ER visit, level 5",MedStar Harbor Hospital,MedStar Health,843.85,843.85,1
+99285,"ER visit, level 5",Meritus Medical Center,Meritus,849.52,849.52,1
+99285,"ER visit, level 5",TidalHealth Peninsula,TidalHealth,860.94,860.94,1
+99285,"ER visit, level 5","Frederick Health Hospital, Inc.",Frederick Health,880.0,880.0,1
+99285,"ER visit, level 5",Luminis Health Doctors Community Medical Center,Luminis Health,881.43,881.43,1
+99285,"ER visit, level 5",MedStar Franklin Square Medical Center,MedStar Health,882.43,882.43,1
+99285,"ER visit, level 5",UM Upper Chesapeake Medical Center,Univ. of Maryland Medical System,883.12,883.12,1
+99285,"ER visit, level 5",Holy Cross Germantown Hospital,Holy Cross Health,914.95,914.95,1
+99285,"ER visit, level 5","Adventist HealthCare, Inc. d.b.a Adventist HealthCare White Oak Medical Center",Adventist HealthCare,915.73,915.73,1
+99285,"ER visit, level 5",Atlantic General Hospital,Atlantic General,924.14,924.14,1
+99285,"ER visit, level 5",Greater Baltimore Medical Center,GBMC,938.19,938.19,1
+99285,"ER visit, level 5",Holy Cross Hospital-Silver Spring,Holy Cross Health,966.57,966.57,1
+99285,"ER visit, level 5",MedStar Union Memorial Hospital,MedStar Health,976.04,976.04,1
+99285,"ER visit, level 5",MedStar Southern Hospital Center,MedStar Health,1011.23,1011.23,1
+99285,"ER visit, level 5","Mercy Medical Center, Inc.",Mercy,1015.3,1015.3,1
+99285,"ER visit, level 5",Luminis Health Anne Arundel Medical Center,Luminis Health,1031.31,1031.31,1
+99285,"ER visit, level 5",UM Shore Medical Center at Easton,Univ. of Maryland Medical System,1056.23,1056.23,1
+99285,"ER visit, level 5",UM Shore Medical Center at Chestertown,Univ. of Maryland Medical System,1056.23,1056.23,1
+99285,"ER visit, level 5",MedStar St. Mary's Hospital,MedStar Health,1061.8,1061.8,1
+99285,"ER visit, level 5",Johns Hopkins Howard County Medical Center,Johns Hopkins Medicine,1088.88,690.51,2
+99285,"ER visit, level 5",MedStar Good Samaritan Hospital,MedStar Health,1109.53,1109.53,1
+99285,"ER visit, level 5",Johns Hopkins Bayview Medical Center,Johns Hopkins Medicine,1124.66,1124.66,1
+99285,"ER visit, level 5",MedStar Montgomery Medical Center,MedStar Health,1170.44,1170.44,1
+99285,"ER visit, level 5",UM Capital Region Medical Center,Univ. of Maryland Medical System,1234.03,1234.03,1
+99285,"ER visit, level 5",Suburban Hospital,Johns Hopkins Medicine,1311.77,1311.77,1
+99285,"ER visit, level 5",UMMC Midtown Campus,Univ. of Maryland Medical System,1370.81,1370.81,1
+99285,"ER visit, level 5",University of Maryland Medical Center,Univ. of Maryland Medical System,1684.62,1093.61,2
+99285,"ER visit, level 5",The Johns Hopkins Hospital,Johns Hopkins Medicine,1756.89,1756.89,1

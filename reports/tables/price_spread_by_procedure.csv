@@ -1,0 +1,21 @@
+code,procedure,hospitals,lowest,p10,median,p90,highest,p90_over_p10,max_over_min,cheapest_hospital,priciest_hospital
+93005,ECG tracing,34,23.92,29.97,57.49,148.36,240.6,5.0,10.1,MedStar St. Mary's Hospital,UM Shore Medical Center at Cambridge
+73721,"MRI leg joint, no contrast",34,268.78,287.31,601.24,995.21,1884.33,3.5,7.0,Suburban Hospital,"Adventist HealthCare Fort Washington Medical Center, Inc."
+70551,"MRI brain, no contrast",34,251.62,266.33,555.5,853.16,1764.06,3.2,7.0,Suburban Hospital,"Adventist HealthCare Fort Washington Medical Center, Inc."
+72148,"MRI lumbar spine, no contrast",34,240.18,254.23,530.25,814.38,1683.87,3.2,7.0,Suburban Hospital,"Adventist HealthCare Fort Washington Medical Center, Inc."
+70450,"CT head, no contrast",34,53.34,64.06,102.99,163.8,277.83,2.6,5.2,UM Shore Medical Center at Cambridge,UM Shore Medical Center at Easton
+74177,"CT abdomen and pelvis, with contrast",34,157.48,189.11,304.06,483.6,820.26,2.6,5.2,UM Shore Medical Center at Cambridge,UM Shore Medical Center at Easton
+99213,"Clinic visit, established, level 3",31,118.62,131.44,216.53,324.88,379.81,2.5,3.2,MedStar Harbor Hospital,Luminis Health Doctors Community Medical Center
+99214,"Clinic visit, established, level 4",31,148.27,164.3,272.52,407.9,487.13,2.5,3.3,MedStar Harbor Hospital,The Johns Hopkins Hospital
+71046,"X-ray chest, 2 views",33,76.65,100.05,163.9,249.91,592.87,2.5,7.7,UM Baltimore Washington Medical Center,"Adventist HealthCare Fort Washington Medical Center, Inc."
+73030,X-ray shoulder,34,74.07,94.95,163.56,237.39,251.57,2.5,3.4,Greater Baltimore Medical Center,Holy Cross Hospital-Silver Spring
+76700,Ultrasound abdomen,34,340.74,436.75,739.59,1065.85,1152.53,2.4,3.4,Greater Baltimore Medical Center,UMMC Midtown Campus
+36415,Blood draw,31,6.0,16.75,21.59,29.12,66.08,1.7,11.0,Greater Baltimore Medical Center,UM Shore Medical Center at Chestertown
+84443,Thyroid test (TSH),34,25.06,31.34,39.28,50.06,123.9,1.6,4.9,Johns Hopkins Howard County Medical Center,UM Shore Medical Center at Chestertown
+80053,Comprehensive metabolic panel,34,25.06,30.86,39.3,50.06,123.9,1.6,4.9,Johns Hopkins Howard County Medical Center,UM Shore Medical Center at Chestertown
+85025,Complete blood count,34,16.72,20.57,26.2,33.37,82.6,1.6,4.9,Johns Hopkins Howard County Medical Center,UM Shore Medical Center at Chestertown
+99283,"ER visit, level 3",34,200.46,237.28,289.51,368.15,502.0,1.6,2.5,UM Charles Regional Medical Center,The Johns Hopkins Hospital
+99284,"ER visit, level 4",34,400.92,474.56,555.04,742.94,1003.93,1.6,2.5,UM Charles Regional Medical Center,The Johns Hopkins Hospital
+81001,Urinalysis,33,7.84,18.8,24.11,30.04,74.34,1.6,9.5,Greater Baltimore Medical Center,UM Shore Medical Center at Chestertown
+80048,Basic metabolic panel,34,18.41,22.63,28.82,36.71,90.86,1.6,4.9,Johns Hopkins Howard County Medical Center,UM Shore Medical Center at Chestertown
+99285,"ER visit, level 5",34,701.61,802.63,952.38,1288.45,1756.89,1.6,2.5,UM Charles Regional Medical Center,The Johns Hopkins Hospital

@@ -26,6 +26,7 @@ venv/
 # duckdb
 *.duckdb
 *.duckdb.wal
+.tmp/
 
 # os and editors
 .DS_Store
